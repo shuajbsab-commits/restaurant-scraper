@@ -1,0 +1,17 @@
+{
+  "name": "restaurant-scraper",
+  "version": "1.0.0",
+  "description": "Headless browser scraper for restaurant menu extraction",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "playwright": "^1.50.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
